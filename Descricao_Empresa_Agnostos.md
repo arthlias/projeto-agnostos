@@ -1,23 +1,4 @@
-# Árvore, Planejamento e Identidade Visual – Agnostos Cyber Defense
-
-# Árvore – Agnostos Cyber Defense
-projeto-agnostos/
-├── index.html
-├── Descricao_Empresa_Agnostos.md
-├── css/
-│   └── style.css
-├── js/
-│   └── script.js
-└── img/
-    ├── logo.svg
-	├── card-hsm.jpg
-	├── card-kms.jpg
-	├── card-soc.jpg
-	├── hero-criptografia.jpg
-	├── hero-hardware.jpg
-	├── hero-soc.jpg
-	└── sobre-engenharia.jpg
-
+# Planejamento e Identidade Visual – Agnostos Cyber Defense
 
 ## 1. Definição da Empresa (fictícia)
 - **Nome da empresa:** Agnostos Cyber Defense. Vem do grego *Agnostos Theos*, "Ao Deus Desconhecido". O nome indica uma defesa que não aparece e que não se deixa decifrar.
