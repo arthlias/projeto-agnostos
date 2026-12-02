@@ -45,3 +45,5 @@ O arquivo `Descricao_Empresa_Agnostos.md` possui o nome da empresa, o ramo, o p�
 - CSS3
 - Bootstrap 5
 - JavaScript
+
+## Foi utilizado IA (Gemini) para gerar a logomarca em .svg com base na definição da empresa.
